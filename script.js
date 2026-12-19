@@ -4,8 +4,8 @@ function closeMenu(){links.classList.remove('open');menu.setAttribute('aria-expa
 menu.addEventListener('click',()=>{const open=links.classList.toggle('open');menu.setAttribute('aria-expanded',String(open));menu.setAttribute('aria-label',open?'סגירת תפריט':'פתיחת תפריט')});
 links.querySelectorAll('a').forEach(a=>a.addEventListener('click',closeMenu));
 document.addEventListener('keydown',e=>{if(e.key==='Escape'&&links.classList.contains('open')){closeMenu();menu.focus()}});
-const gallery=document.querySelector('#gallery-dialog'),full=document.querySelector('#gallery-full'),title=document.querySelector('#gallery-title');let lastPhoto;
-document.querySelectorAll('.gallery-item').forEach(el=>el.addEventListener('click',()=>{lastPhoto=el;full.src=el.dataset.image;full.alt=el.querySelector('img').alt;title.textContent=el.dataset.title;gallery.showModal()}));
+const gallery=document.querySelector('#gallery-dialog'),full=document.querySelector('#gallery-full');let lastPhoto;
+document.querySelectorAll('.gallery-item').forEach(el=>el.addEventListener('click',()=>{lastPhoto=el;full.src=el.dataset.image;full.alt=el.querySelector('img').alt;gallery.showModal()}));
 gallery.querySelector('.close-dialog').addEventListener('click',()=>gallery.close());
 gallery.addEventListener('click',e=>{if(e.target===gallery)gallery.close()});
 gallery.addEventListener('close',()=>{lastPhoto?.focus()});
