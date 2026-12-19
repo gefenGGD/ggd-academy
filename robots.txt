@@ -1,4 +1,4 @@
 User-agent: *
 Allow: /
 
-Sitemap: https://academy.ggd-barber.co.il/sitemap.xml
+Sitemap: https://ggd-academy.vercel.app/sitemap.xml
