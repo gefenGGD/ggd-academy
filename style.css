@@ -6,5 +6,5 @@
 @media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}*,*::before,*::after{transition:none!important}}
 
 .video-grid{display:flex;flex-wrap:wrap;justify-content:center;gap:15px}.video-item{cursor:default;flex:0 0 calc((100% - 30px)/3)}.video-item video{display:block;width:100%;height:auto;aspect-ratio:4/4.3;object-fit:cover;object-position:center 45%;background:#1b1b1a;pointer-events:none}
-.video-item video[src*="ggd-01"]{object-position:center 62%}.video-item video[src*="ggd-03"]{object-position:center 40%}.video-item video[src*="ggd-04"]{object-position:center 14%}.video-item video[src*="ggd-05"]{object-position:center 45%}.video-item video[src*="ggd-06"]{object-position:center 70%}
+.video-item video[src*="ggd-01"]{object-position:center 62%}.video-item video[src*="ggd-02"]{object-position:center 14%}.video-item video[src*="ggd-03"]{object-position:center 40%}.video-item video[src*="ggd-04"]{object-position:center 6%}.video-item video[src*="ggd-05"]{object-position:center 45%}.video-item video[src*="ggd-06"]{object-position:center 70%}
 @media(max-width:760px){.video-grid{gap:10px}.video-item{flex:0 0 calc((100% - 10px)/2)}.video-item video{aspect-ratio:3/4}}
