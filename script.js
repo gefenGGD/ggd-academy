@@ -4,11 +4,6 @@ function closeMenu(){links.classList.remove('open');menu.setAttribute('aria-expa
 menu.addEventListener('click',()=>{const open=links.classList.toggle('open');menu.setAttribute('aria-expanded',String(open));menu.setAttribute('aria-label',open?'סגירת תפריט':'פתיחת תפריט')});
 links.querySelectorAll('a').forEach(a=>a.addEventListener('click',closeMenu));
 document.addEventListener('keydown',e=>{if(e.key==='Escape'&&links.classList.contains('open')){closeMenu();menu.focus()}});
-const gallery=document.querySelector('#gallery-dialog'),full=document.querySelector('#gallery-full');let lastPhoto;
-document.querySelectorAll('.gallery-item').forEach(el=>el.addEventListener('click',()=>{lastPhoto=el;full.src=el.dataset.image;full.alt=el.querySelector('img').alt;gallery.showModal()}));
-gallery.querySelector('.close-dialog').addEventListener('click',()=>gallery.close());
-gallery.addEventListener('click',e=>{if(e.target===gallery)gallery.close()});
-gallery.addEventListener('close',()=>{lastPhoto?.focus()});
 const form=document.querySelector('#lead-form'),phone=document.querySelector('#phone'),nameInput=document.querySelector('#name');
 form.querySelector('button[type=submit]').disabled=false;
 phone.addEventListener('input',()=>phone.setCustomValidity(''));
@@ -24,3 +19,5 @@ form.addEventListener('submit',e=>{
  document.querySelector('#form-message').textContent='ההודעה מוכנה. יש לאשר את שליחתה בוואטסאפ.';
  window.location.href=url;
 });
+
+document.querySelectorAll('.video-item video').forEach(v=>{v.muted=true;const p=v.play();if(p)p.catch(()=>{});});
